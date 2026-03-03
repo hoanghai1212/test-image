@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phiếu Lương - Trần Hoài An</title>
+    <style>
+        /* Xóa lề và khoảng cách mặc định của trình duyệt */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden; /* Ngăn chặn cuộn trang */
+            background-color: #f4f4f4;
+        }
+
+        /* Tạo một liên kết bao phủ toàn bộ màn hình */
+        .fullscreen-link {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100vw;
+            height: 100vh;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Tối ưu hóa hiển thị hình ảnh */
+        .payslip-image {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain; /* Đảm bảo hình ảnh hiển thị đầy đủ không bị cắt */
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Hiệu ứng khi di chuột (optional) */
+        .fullscreen-link:hover .payslip-image {
+            opacity: 0.95;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Link bao phủ toàn bộ màn hình -->
+    <a href="https://www.netflix.com" class="fullscreen-link">
+        <img 
+            src="HoaiAn-2_page-0001.jpg" 
+            alt="Phiếu Lương" 
+            class="payslip-image"
+            onerror="this.src='https://via.placeholder.com/800x1200?text=Khong+the+tai+hinh+anh+phieu+luong'"
+        >
+    </a>
+
+</body>
+</html>
